@@ -13,18 +13,7 @@ PR Conflict Resolver automatically analyzes merge conflicts in your Pull Request
 
 ## 🚀 Quick Start
 
-### Option 1: Use the Deployed App (Recommended)
-
-The easiest way to get started is using the live app:
-
-1. **Visit** [https://studious-octo-parakeet-blond.vercel.app/](https://studious-octo-parakeet-blond.vercel.app/)
-2. Click **"Sign in with GitHub"**
-3. **Install the GitHub App** on your repositories
-   - Choose specific repositories or all repositories
-   - Works with both personal and organization repos
-4. **Done!** The bot will start monitoring your PRs automatically
-
-### Option 2: Run Locally
+Run Locally
 
 If you want to run your own instance, see the [For Developers](#-for-developers) section below.
 
